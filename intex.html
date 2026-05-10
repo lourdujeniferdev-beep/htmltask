@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task 1</title>
+
+   
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- task 1 -->
+    <fieldset class="jeni">
+        <legend>User Personal Information </legend>
+          
+          <div >
+          
+     
+
+        <form >
+            
+        <label for="name">Enter Your Full Name:</label><br>
+        <input type="text"  id="name" required><br>
+
+        <lable for="email">Enter Your Email:</lable><br>
+        <input type="email" id="email" required><br>
+
+        <lable for="password">Enter Your Password</lable><br>
+        <input type="password" id="password"><br>
+
+        <lable for="password">Confirm Your Password</lable><br>
+        <input type="password" id="password"><br>
+
+          <div class="box1">
+                  <label>Enter Your Gender:</label><br>
+
+                  <input type="radio" id="radio" name="Gender">
+                  <lable for="radio" >Male</lable>
+
+                   <input type="radio" id="radio" name="Gender">
+                    <label for="radio">Female</label>
+
+                  <input type="radio" id="radio" name="Gender">
+                 <label for="radio">Others</label>  <br>
+
+              </div>
+        <label for="date">Enter Your Data of Birth</label><br>
+        <input type="date" id="date" required> <br>
+
+        <label >Enter Your Address:</label><br>
+        <textarea></textarea><br>
+
+        <button type="submit" >Submit</button>
+
+        </form>
+
+    </div>
+    </fieldset>
+   
+      
+  
+    
+<br>
+    <hr>
+
+    <!-- task 2 -->
+
+    <div class="form-box2">
+        <h1>Novell Services Login</h1>
+        <div class="box2">
+        <label for="name" >Username:</label>
+        <input type="text" id="name" required><br>
+        </div>
+        <div class="box2">
+        <label  for="password">Password:</label>
+        <input type="password" id="password" required><br>
+        </div>
+        <div class="box2">
+         <label  for="text">City Of Employment:</label>
+        <input type="text" id="text" required><br>
+        </div>
+
+        <div class="box2">
+       <label>Web Server:</label>
+       <select>
+        <option>- choose a server -</option>
+        <option>server 1</option>
+        <option>server 2</option>
+        <option>server 3</option>
+       </select>
+       </div>
+      <div class="box2">
+         <br>
+         <label for="role">Please Specify your role:</label> <br>
+       
+         <div class="box3">
+             <input type="radio"  id="radio" name="role">
+             <lable for="radio">Admin</lable><br>
+
+              <input type="radio"  id="radio" name="role">
+              <lable for="radio">Engineer</lable><br>
+
+              <input type="radio"  id="radio" name="role">
+              <lable for="radio">Manager</lable><br>
+       
+              <input type="radio"  id="radio" name="role">
+              <lable for="radio">Guest</lable><br>
+           </div>
+       </div>
+
+         <div class="box2">
+
+              <label>Single sign-on to the following:</label> <br>
+ 
+              <div class="box3">
+                  <input type="checkbox" id="checkbox" >
+                   <label for="checkbox">Mail</label> <br>
+       
+                   <input type="checkbox" id="checkbox" >
+                   <label for="checkbox">Payroll</label> <br>
+       
+                   <input type="checkbox" id="checkbox" >
+                   <label for="checkbox">Self-service</label> <br>
+               </div>
+          </div>
+    
+       <div class="buttons">
+
+       <button type="submit">Login</button> <button type="reset">Reset</button>
+     </div>
+       
+    </div>
+
+    <br>
+    <hr>
+
+
+    <!-- task 3 -->
+
+    <!-- <table border="1" >
+        <tr>
+            <th>name</th>
+            <th>age</th>
+            <th>location</th>
+            <th>gender</th>
+            
+
+        </tr>
+
+         <tr>
+           <td>jeni</td>
+           <td>23</td>
+           <td>chennai</td>
+           <td>female</td>
+
+        </tr>
+        <tr>
+           <td>beni</td>
+           <td>23</td>
+           <td>thiruvanamali</td>
+           <td>female</td>
+
+        </tr>
+        <tr>
+           <td>lourdu</td>
+           <td>23</td>
+           <td>kerala</td>
+           <td>female</td>
+
+        </tr>
+     <tr>
+           <td>jenifer</td>
+           <td>23</td>
+           <td>mumbai</td>
+           <td>female</td>
+
+        </tr>
+    </table>
+   -->
+  
+
+   <table border="1" cellpadding="10" cellspacing="5"  class="tables">
+    <tr class="head1">
+        <th rowspan="2">Heading</th>
+         <th>Students</th>
+          <th colspan="3">Details</th>
+          
+
+    </tr>
+      <tr class="head2">
+        <th>Id</th>
+         <th>Name</th>
+          <th>Department</th>
+           <th>Roll Number</th>
+    </tr>
+    <tr>
+        <td rowspan="4">Students List</td>
+         <td>1</td>
+          <td>Victor</td>
+           <td>Computer science</td>
+            <td>123455</td>
+            
+       
+    </tr>
+      <tr>
+        <td>2</td>
+         <td>Williams</td>
+          <td class="head3">Electonics</td>
+           <td>234555</td>
+            
+       
+    </tr>
+    <tr>
+        <td class="head3">3</td>
+         <td>Harry</td>
+          <td>Electrical</td>
+           <td>378679</td>
+           
+        </tr>
+
+
+        <tr>
+
+        <td>4</td>
+          <td>Rick</td>
+           <td>civil</td>
+            <td class="head3">45678</td>
+        </tr>
+        
+
+   </table>
+
+    
+
+    
+</body>
+</html>
